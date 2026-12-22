@@ -4,7 +4,7 @@ window.CONFIG = {
   hora: '7:00 p. m.',
 
   // Hoja de Google de confirmaciones: URL que termina en /exec (vacío: llegan por WhatsApp)
-  scriptUrl: '',
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbxPrIt4HhMjh3cUxLOnzW6VvM_G1gNtIWGZeP4ymRRj-al4l9I6TmDbErbnxmAYeIrNqQ/exec',
 
   // Dirección pública de la invitación
   web: 'https://jadeinkinvitacionesdigitales-source.github.io/xv-grace-daniela/',

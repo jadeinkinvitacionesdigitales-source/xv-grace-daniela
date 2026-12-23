@@ -19,5 +19,5 @@ window.CONFIG = {
   drive: 'https://drive.google.com/drive/folders/1gQ33KDHSEzg67kT9ywVucGXdmkpW-S4h?usp=sharing',
 
   // Música de fondo, p. ej. 'musica/cancion.mp3' (vacío: sin música)
-  musica: ''
+  musica: 'musica/cancion.mp3'
 };
